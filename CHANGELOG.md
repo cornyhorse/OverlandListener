@@ -200,6 +200,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
+## [1.197.0] - 2026-12-01
+
+### Changed
+- Bumped dependencies to latest compatible versions.
+
+#### Runtime
+```
+- boto3==1.44.14
++ boto3==1.44.16
+```
+
 ## [1.196.0] - 2026-11-30
 
 ### Changed
