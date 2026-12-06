@@ -205,6 +205,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
+## [1.202.0] - 2026-12-06
+
+### Changed
+- Bumped dependencies to latest compatible versions.
+
+#### Runtime
+```
+- fastapi==0.165.1
++ fastapi==0.165.2
+```
+
+#### Dev
+```
+- black==26.10.1
++ black==26.12.0
+```
+
 ## [1.201.0] - 2026-12-05
 
 ### Changed
