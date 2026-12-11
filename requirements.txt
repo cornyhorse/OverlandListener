@@ -1,4 +1,4 @@
-fastapi==0.166.0
+fastapi==0.167.0
 uvicorn[standard]==0.56.0
-boto3==1.44.22
+boto3==1.44.23
 certifi>=2026.10.19  # emSign ECC Root CA - G3 distrust (2026-10)
