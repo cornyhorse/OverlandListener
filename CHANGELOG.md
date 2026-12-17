@@ -213,6 +213,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
+## [1.210.0] - 2026-12-17
+
+### Changed
+- Bumped dependencies to latest compatible versions.
+
+#### Runtime
+```
+- uvicorn[standard]==0.57.0
+- boto3==1.45.1
++ uvicorn[standard]==0.58.0
++ boto3==1.45.2
+```
+
 ## [1.209.0] - 2026-12-16
 
 ### Changed
