@@ -1,6 +1,6 @@
 """OverlandListener — receive and store GPS data from the Overland app."""
 
-__version__ = "1.217.0"
+__version__ = "1.218.0"
 
 import hashlib
 import hmac
